@@ -1,4 +1,4 @@
-# Welcome to the Atom wiki!
+# Welcome to the Atom OS wiki!
 
 ## What's the Atom OS project ?
 
