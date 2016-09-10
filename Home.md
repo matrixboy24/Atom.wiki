@@ -1,6 +1,6 @@
-Welcome to the Atom wiki!# 
+# Welcome to the Atom wiki!
 
-What's the Atom OS project ?## 
+## What's the Atom OS project ?
 
 We are french students (sorry for our broken English) and we love computer and linux. So we decided to make our custom version of Arch Linux.
 
